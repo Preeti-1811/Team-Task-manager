@@ -1,0 +1,14 @@
+<h2>Projects</h2>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Project Name" class="form-control mb-3">
+    <button class="btn btn-primary">Create Project</button>
+</form>
+
+<ul>
+{% for project in projects %}
+    <li>{{ project.name }}</li>
+{% endfor %}
+</ul>
+
+<a href="/dashboard">Back</a>
